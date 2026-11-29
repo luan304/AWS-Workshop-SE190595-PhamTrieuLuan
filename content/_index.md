@@ -20,13 +20,13 @@ chapter: false
 
 &emsp; **Major:** Artificial Intelligence
 
-&emsp; **Class:** AWS092026
+&emsp; **Class:** CBT_TEAM
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
+&emsp; **Internship Duration:** From 14/09/2026 to 30/11/2026
 
 ![Your profile picture](/AWS-Workshop-SE190595-PhamTrieuLuan/images/avatar1.jpg)
 
