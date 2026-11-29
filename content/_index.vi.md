@@ -19,13 +19,13 @@ chapter: false
 
 &emsp; **Ngành:** Trí Tuệ Nhân Tạo
 
-&emsp; **Lớp:** AWS092026
+&emsp; **Lớp:** CBT_TEAM
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 14/12/2026
+&emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 30/11/2026
 
 ![Ảnh đại diện của bạn](/AWS-Workshop-SE190595-PhamTrieuLuan/images/avatar1.jpg)
 
